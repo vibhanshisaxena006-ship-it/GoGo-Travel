@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+GoGo Travel - Travel Made Easy
+    <header>
+        <h1>GoGo Travel</h1>
+        <p>Your Trusted Partner for Safe & Affordable Travel</p>
+    </header>
+
+    <section class="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>🚐 One-Way Taxi Service</li>
+            <li>🚕 Round Trip Booking</li>
+            <li>📦 Parcel Delivery</li>
+            <li>🚘 Outstation Rides</li>
+            <li>📍 Pickup & Drop Service</li>
+            <li>💼 Corporate Travel</li>
+        </ul>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Us</h2>
+        <p>📞 <a href="tel:+919259803073">9259803073</a></p>
+        <p>💬 WhatsApp: <a href="https://wa.me/919259803073">Click to Chat</a></p>
+    </section>
+
+    <footer>
+        <p>© 2025 GoGo Travel. All Rights Reserved.</p>
+    </footer>
